@@ -33,11 +33,13 @@ Every card opens its repository.
 This is a line maze, the kind my line follower is programmed to solve. Here you steer. Pick a direction, press **Create** on the page that opens, and the robot follows the tape to the next junction. The board updates in about a minute.
 
 <!-- maze:start -->
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/maze-dark.svg?v=0"><img src="assets/maze-light.svg?v=0" width="840" alt="Line maze with the robot in it. The finish is the green disc on the right."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/maze-dark.svg?v=1"><img src="assets/maze-light.svg?v=1" width="840" alt="Line maze with the robot in it. The finish is the green disc on the right."></picture></p>
 
-<p align="center"><a href="https://github.com/Krishna-Das20/Krishna-Das20/issues/new?title=robot%3A+up&amp;body=Press+Create+and+the+robot+drives+up.+Give+it+about+a+minute%2C+then+refresh+the+profile."><img src="assets/key-up.svg" width="150" alt="Drive up"></a>
-<a href="https://github.com/Krishna-Das20/Krishna-Das20/issues/new?title=robot%3A+down&amp;body=Press+Create+and+the+robot+drives+down.+Give+it+about+a+minute%2C+then+refresh+the+profile."><img src="assets/key-down.svg" width="150" alt="Drive down"></a>
+<p align="center"><a href="https://github.com/Krishna-Das20/Krishna-Das20/issues/new?title=robot%3A+left&amp;body=Press+Create+and+the+robot+drives+left.+Give+it+about+a+minute%2C+then+refresh+the+profile."><img src="assets/key-left.svg" width="150" alt="Drive left"></a>
+<a href="https://github.com/Krishna-Das20/Krishna-Das20/issues/new?title=robot%3A+up&amp;body=Press+Create+and+the+robot+drives+up.+Give+it+about+a+minute%2C+then+refresh+the+profile."><img src="assets/key-up.svg" width="150" alt="Drive up"></a>
 <a href="https://github.com/Krishna-Das20/Krishna-Das20/issues/new?title=robot%3A+right&amp;body=Press+Create+and+the+robot+drives+right.+Give+it+about+a+minute%2C+then+refresh+the+profile."><img src="assets/key-right.svg" width="150" alt="Drive right"></a></p>
+
+Recent drivers: [Krishna-Das20](https://github.com/Krishna-Das20) →
 <!-- maze:end -->
 
 <details>
