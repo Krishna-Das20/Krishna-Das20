@@ -30,17 +30,16 @@ Every card opens its repository.
 
 ## Drive the robot
 
-This is a line maze, the kind my line follower is programmed to solve. Here you steer. Pick a direction, press **Create** on the page that opens, and the robot follows the tape to the next junction. The board updates in about a minute.
+This is a line maze, the kind my line follower is programmed to solve. Here you steer. Press an arrow and the robot follows the tape to the next junction.
 
-<!-- maze:start -->
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/maze-dark.svg?v=1"><img src="assets/maze-light.svg?v=1" width="840" alt="Line maze with the robot in it. The finish is the green disc on the right."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://robot-maze-drab.vercel.app/maze.svg?theme=dark"><img src="https://robot-maze-drab.vercel.app/maze.svg?theme=light" width="840" alt="Line maze with the robot in it. The finish is the green disc on the right."></picture></p>
 
-<p align="center"><a href="https://github.com/Krishna-Das20/Krishna-Das20/issues/new?title=robot%3A+left&amp;body=Press+Create+and+the+robot+drives+left.+Give+it+about+a+minute%2C+then+refresh+the+profile."><img src="assets/key-left.svg" width="150" alt="Drive left"></a>
-<a href="https://github.com/Krishna-Das20/Krishna-Das20/issues/new?title=robot%3A+up&amp;body=Press+Create+and+the+robot+drives+up.+Give+it+about+a+minute%2C+then+refresh+the+profile."><img src="assets/key-up.svg" width="150" alt="Drive up"></a>
-<a href="https://github.com/Krishna-Das20/Krishna-Das20/issues/new?title=robot%3A+right&amp;body=Press+Create+and+the+robot+drives+right.+Give+it+about+a+minute%2C+then+refresh+the+profile."><img src="assets/key-right.svg" width="150" alt="Drive right"></a></p>
-
-Recent drivers: [Krishna-Das20](https://github.com/Krishna-Das20) →
-<!-- maze:end -->
+<p align="center">
+<a href="https://robot-maze-drab.vercel.app/move/left"><img src="assets/key-left.svg" width="150" alt="Drive left"></a>
+<a href="https://robot-maze-drab.vercel.app/move/up"><img src="assets/key-up.svg" width="150" alt="Drive up"></a>
+<a href="https://robot-maze-drab.vercel.app/move/down"><img src="assets/key-down.svg" width="150" alt="Drive down"></a>
+<a href="https://robot-maze-drab.vercel.app/move/right"><img src="assets/key-right.svg" width="150" alt="Drive right"></a>
+</p>
 
 <details>
 <summary><b>How the robot shortens its path</b></summary>
@@ -55,7 +54,7 @@ The real one has no map. It explores with the left-hand rule and writes down eac
 | `L U S` | `R` |
 | `R U L` | `U` |
 
-Repeat until no `U` is left and you have the direct route. When you finish a maze here, the same rule scores your run.
+Repeat until no `U` is left and you have the direct route. The board above writes down your turns in the same letters.
 
 </details>
 
