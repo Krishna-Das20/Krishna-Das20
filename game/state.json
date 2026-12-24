@@ -1,0 +1,19 @@
+{
+ "maze": 1,
+ "at": [
+  0,
+  2
+ ],
+ "facing": "right",
+ "turns": "",
+ "last": [
+  [
+   0,
+   2
+  ]
+ ],
+ "by": null,
+ "version": 0,
+ "drivers": [],
+ "solved": []
+}
